@@ -1,15 +1,15 @@
 {
-  "versionName": "1.5.2",
-  "versionCode": 15,
+  "versionName": "1.6.0",
+  "versionCode": 16,
   "forceUpdate": false,
-  "title": "SANWEI AI Mobile v1.5.2",
-  "releaseNotes": "1. 新增 App 内在线自动更新（自动检测新版、国内加速镜像下载、SHA-256 校验、一键覆盖安装保留全部数据）\n2. 任务生成新增实时计时器与 4 阶段进度条（工作台与任务页双同步）\n3. 接入 RunningHub 24 款标准图像大模型（全能图片 PRO/V2/G-2、即梦 Seedream 5.5/5 Pro、FLUX 3.1、千问 3.0、万相 2.7、MiniMax H3）\n4. 升级 RunningHub 内置浏览器：支持站内注册充值、双指自由缩放与一键自动抓取 API Key\n5. 接口设置新增 Momo 充值与创建令牌说明，并将前后置提示词统一移至设置页",
-  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.5.2/SANWEI-AI-Android-v1.5.2.apk",
+  "title": "SANWEI AI Mobile v1.6.0",
+  "releaseNotes": "1. 全新「美颜美型」离线模块（工作台升级为 AI | 美颜 | 液化 | 调色 四合一）\n2. 内置 468 点高精度离线人脸网格识别，支持多人合影选脸独立精修\n3. 美肤：高低频质感磨皮（保留毛孔发丝不假面）、肤色美白、红润气色、立体修容、亮眼、美牙\n4. 美型：瘦脸、收颧骨、小脸、下巴、额头、大眼、眼距、瘦鼻、嘴型、微笑 10 项滑杆 + 3 套一键预设\n5. 祛痘笔：放大后手指点按无痕修补痘印黑点，绝不误删 Cos 眼妆与泪痣，全部无损落盘 50MP 原图",
+  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.6.0/SANWEI-AI-Android-v1.6.0.apk",
   "mirrorUrls": [
-    "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.5.2/SANWEI-AI-Android-v1.5.2.apk",
-    "https://ghfast.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.5.2/SANWEI-AI-Android-v1.5.2.apk"
+    "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.6.0/SANWEI-AI-Android-v1.6.0.apk",
+    "https://ghfast.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.6.0/SANWEI-AI-Android-v1.6.0.apk"
   ],
   "fallbackUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/latest",
-  "sha256": "70888f7d4d2c8ed76306081e7a6ad54421894500a4910fdfe9002295738c3562",
-  "sizeBytes": 30713420
+  "sha256": "3dc5e38b4bc929682b0da7a3588acdb83c6d880fbe1f5dec78ae0439b5df758d",
+  "sizeBytes": 33509773
 }
