@@ -1,22 +1,22 @@
 {
-  "versionName": "1.8.0",
-  "versionCode": 19,
+  "versionName": "1.8.1",
+  "versionCode": 20,
   "forceUpdate": false,
-  "title": "SANWEI AI Mobile v1.8.0",
-  "releaseNotes": "1. 调色新增局部蒙版：支持主体/背景自动识别、画笔、径向与线性渐变，带反选、羽化与红膜透视\n2. 内置电脑版 SANWEI AI 全部 22 条收藏修图预设，完善分类标签并新增「仅收藏」筛选\n3. 在线更新全面提速：并行测速选优 + 多线路并发分片加速 + 断点续传，大幅缩短下载耗时\n4. 深度稳定性加固：61MP 高像素大图与 RAW 显影大幅降内存防闪退，修复窄屏排版、液化冻结撤销及多项细节问题",
-  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+  "title": "SANWEI AI Mobile v1.8.1",
+  "releaseNotes": "【紧急修复】\n1. 彻底修复 v1.8.0 相机 RAW 显影（松下 RW2、索尼 ARW、佳能 CR3 等）在安卓 11-16 机型上的内存双重释放闪退与预览灰白条纹花屏问题\n2. 优化 RAW 预览显影为零拷贝直读 16-bit 线性数据，内存更低更稳\n3. 包含 v1.8.0 全部新特性：局部蒙版调色、电脑版 22 条收藏预设与多线路并发加速更新",
+  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
   "mirrorUrls": [
-    "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-    "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-    "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-    "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-    "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-    "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-    "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-    "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-    "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk"
+    "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+    "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+    "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+    "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+    "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+    "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+    "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+    "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+    "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk"
   ],
-  "fallbackUrl": "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
-  "sha256": "5f200abc28f1f8087876c869cf0bfec8086994c0cb6d97661b8c4df7524a3176",
+  "fallbackUrl": "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.1/SANWEI-AI-Android-v1.8.1.apk",
+  "sha256": "c801ebb376812a3805b206155e29d740ed8bbb8e39c3f0ce51660d58d3827cdd",
   "sizeBytes": 36018281
 }
