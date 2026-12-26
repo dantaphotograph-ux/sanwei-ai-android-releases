@@ -1,17 +1,22 @@
 {
-  "versionName": "1.7.0",
-  "versionCode": 18,
+  "versionName": "1.8.0",
+  "versionCode": 19,
   "forceUpdate": false,
-  "title": "SANWEI AI Mobile v1.7.0",
-  "releaseNotes": "1. 新增离线 16-bit 相机 RAW 显影：内置 LibRaw 0.22 引擎，支持索尼 ARW / 佳能 CR3·CR2 / 尼康 NEF / 富士 RAF / DNG 等格式与读卡器直导，内置三套人像显影风格与 7 项 14-bit 动态范围滑杆，全分辨率保留 EXIF 进入工作台\n2. 新增退出自动存草稿与本地草稿箱：杀后台或退出软件自动保存修图进度、撤销历史、选区涂抹与待合并 AI 融合，下次打开一键续修（最多保留 5 份草稿）；任务页支持跨草稿一键恢复融合\n3. 稳定性与在线更新优化：5000 万像素调色内存流式优化防闪退；更新检测改为高速国内代理优先，新增慢速线路自动切换与实时网速显示",
-  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.7.0/SANWEI-AI-Android-v1.7.0.apk",
+  "title": "SANWEI AI Mobile v1.8.0",
+  "releaseNotes": "1. 调色新增局部蒙版：支持主体/背景自动识别、画笔、径向与线性渐变，带反选、羽化与红膜透视\n2. 内置电脑版 SANWEI AI 全部 22 条收藏修图预设，完善分类标签并新增「仅收藏」筛选\n3. 在线更新全面提速：并行测速选优 + 多线路并发分片加速 + 断点续传，大幅缩短下载耗时\n4. 深度稳定性加固：61MP 高像素大图与 RAW 显影大幅降内存防闪退，修复窄屏排版、液化冻结撤销及多项细节问题",
+  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
   "mirrorUrls": [
-    "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.7.0/SANWEI-AI-Android-v1.7.0.apk",
-    "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.7.0/SANWEI-AI-Android-v1.7.0.apk",
-    "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.7.0/SANWEI-AI-Android-v1.7.0.apk",
-    "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.7.0/SANWEI-AI-Android-v1.7.0.apk"
+    "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+    "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+    "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+    "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+    "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+    "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+    "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+    "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+    "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk"
   ],
-  "fallbackUrl": "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.7.0/SANWEI-AI-Android-v1.7.0.apk",
-  "sha256": "e424d320af4c065246e9fa4b9e31a1e48df323f36339dc1e4383e4a4d810d4c8",
-  "sizeBytes": 35804445
+  "fallbackUrl": "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.8.0/SANWEI-AI-Android-v1.8.0.apk",
+  "sha256": "5f200abc28f1f8087876c869cf0bfec8086994c0cb6d97661b8c4df7524a3176",
+  "sizeBytes": 36018281
 }
