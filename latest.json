@@ -1,22 +1,22 @@
 {
-  "versionName": "2.0.0",
-  "versionCode": 22,
+  "versionName": "2.0.1",
+  "versionCode": 23,
   "forceUpdate": false,
-  "title": "SANWEI AI Mobile v2.0.0",
-  "releaseNotes": "1. 全新 UI 2.0「潮流人像精修风」视觉升级：中性曜石暗房底色（调色校色零偏色）+ 鸢尾紫兰渐变主按钮 + 磨砂细描边层级。\n2. 五大修图模块全线新增「实时拉帘对比」：AI 工作台、人像美颜、液化、调色、16-bit RAW 显影均支持丝滑拖拽对比，带 50% 轻磁吸与防误画保护。\n3. ACR 光影调色升级单滑杆 + 横向参数胶囊条，释放更多看图画布空间；统一顶栏滚动模式切换与四角悬浮胶囊。\n4. 首页画布卡片、横滑草稿箱、灵感预设库、任务记录与设置页全面翻新，并优化大字体与窄屏适配。",
-  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+  "title": "SANWEI AI Mobile v2.0.1",
+  "releaseNotes": "1. 【核心升级】全新两段式离线人脸检测引擎（内置 SCRFD-500M ONNX + 自动裁切扶正）：彻底解决全身照、半身照、歪头躺拍、Cosplay 厚刘海/眼镜/手部遮挡经常提示「未识别到清晰正脸」的问题；并支持 90°/270°/180° 躺拍与远景人像自动放大重检。\n2. 【体验优化】重构全线「拉帘对比」为 120fps 零重绘跟手引擎：取消起手死区与中线卡手停顿，手指微动即 1:1 丝滑响应，抓握区加宽至 84px，跨 50% 轻震提示不粘手，双击拉手快速回中。",
+  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
   "mirrorUrls": [
-    "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-    "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-    "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-    "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-    "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-    "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-    "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-    "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-    "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk"
+    "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+    "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+    "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+    "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+    "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+    "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+    "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+    "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+    "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk"
   ],
-  "fallbackUrl": "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
-  "sha256": "f62008b67b2a3eb40daa4747236240b012fb0028d72ed7f2c94ac2424ca5f941",
-  "sizeBytes": 38652910
+  "fallbackUrl": "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.1/SANWEI-AI-Android-v2.0.1.apk",
+  "sha256": "1e12544efd617bd248179e1c3aaa06e4b60ebea3fc109c3ab8798eeb885f05ab",
+  "sizeBytes": 41001397
 }
