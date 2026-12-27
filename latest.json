@@ -1,22 +1,22 @@
 {
-    "versionName":  "1.9.0",
-    "versionCode":  21,
-    "forceUpdate":  false,
-    "title":  "SANWEI AI Mobile v1.9.0",
-    "releaseNotes":  "【人像美颜引擎全面升级】\n1. 离线 19 类神经语义人像解析（SegFormer-B0）：精准区分面部、脖颈、发丝、眼眉、嘴唇、珍珠饰品与衣物，穿粉色蕾丝裙/浅杏色衣物也能零误判，同时支持手部贴脸连贯肤色保护\n2. 影棚质感美白与 3D 柔光修容重构：采用高光滚降曲线与智能去黄算法，白皙肤色不发蓝发灰；立体修容升级 3D 侧脸感知\n3. 高精度 160×160 逆向微整形：重写瘦脸、收颧骨与鼻翼水平收窄算法，彻底解决不自然塌陷，并支持透明镜片肤色桥接与眼镜框防弯曲锁定\n4. 安装包极限瘦身与内存保护：集成 19 类模型后包体压缩至约 36.8 MB，在线更新更快，低内存与大图提交后自动回收推理引擎原生内存",
-    "apkUrl":  "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-    "mirrorUrls":  [
-                       "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-                       "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-                       "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-                       "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-                       "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-                       "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-                       "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-                       "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-                       "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk"
-                   ],
-    "fallbackUrl":  "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v1.9.0/SANWEI-AI-Android-v1.9.0.apk",
-    "sha256":  "eb700da853412398f73582d6d3e138259aafb4f10b6466f6cc79e4aea4bbecf5",
-    "sizeBytes":  38621982
+  "versionName": "2.0.0",
+  "versionCode": 22,
+  "forceUpdate": false,
+  "title": "SANWEI AI Mobile v2.0.0",
+  "releaseNotes": "1. 全新 UI 2.0「潮流人像精修风」视觉升级：中性曜石暗房底色（调色校色零偏色）+ 鸢尾紫兰渐变主按钮 + 磨砂细描边层级。\n2. 五大修图模块全线新增「实时拉帘对比」：AI 工作台、人像美颜、液化、调色、16-bit RAW 显影均支持丝滑拖拽对比，带 50% 轻磁吸与防误画保护。\n3. ACR 光影调色升级单滑杆 + 横向参数胶囊条，释放更多看图画布空间；统一顶栏滚动模式切换与四角悬浮胶囊。\n4. 首页画布卡片、横滑草稿箱、灵感预设库、任务记录与设置页全面翻新，并优化大字体与窄屏适配。",
+  "apkUrl": "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+  "mirrorUrls": [
+    "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+    "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+    "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+    "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+    "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+    "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+    "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+    "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+    "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk"
+  ],
+  "fallbackUrl": "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.0.0/SANWEI-AI-Android-v2.0.0.apk",
+  "sha256": "f62008b67b2a3eb40daa4747236240b012fb0028d72ed7f2c94ac2424ca5f941",
+  "sizeBytes": 38652910
 }
