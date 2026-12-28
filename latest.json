@@ -1,22 +1,22 @@
 {
-    "versionName":  "2.1.0",
-    "versionCode":  25,
+    "versionName":  "2.1.1",
+    "versionCode":  26,
     "forceUpdate":  false,
-    "title":  "SANWEI AI Mobile v2.1.0",
-    "releaseNotes":  "1. 【重磅新增·全身美型】内置离线 33 点全身骨架引擎（零联网、支持多人合照/背影/躺拍），新增「美体」模块涵盖头肩（小头/天鹅颈/直角肩/肩宽）、腰臂（瘦手臂/瘦腰/腰部长度/上身长度）、腿部（长腿/长腿·大腿/长腿·小腿/瘦腿）、胸臀（丰胸/胸位提升/美臀）共 15 项精修；长腿采用全宽直线保真算法，拉腿不弯墙、不拉长脸型不压扁鞋底，并支持 50MP 原画质无损提交。\n2. 【人像精修 2.0 全面升级】美颜工作台重构为 8 大模块化暗房分区（一键/祛瑕/皮肤/美型/美体/眼牙/妆容/头发），每组带活跃提示点与独立「重置本组」；新增自动祛痘（护鼻孔不误抹眼妆）、去黑眼圈、淡法令纹、肤色匀色、去油光、去红血丝、瞳孔眼神光、6 款自然色号口红、3 款妆位腮红、立体眉色、高颅顶蓬松与秀发光泽，并扩充下颌角/太阳穴/眼尾角度/鼻长/人中/嘴唇厚薄 6 项五官微调。\n3. 【新增预设与防折叠护航】「一键」新增「清冷氛围妆」与「超模比例」预设；五官与全身逆向网格升级 4 导数微分同胚限幅，极端全拉满依旧顺滑无撕裂。",
-    "apkUrl":  "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
+    "title":  "SANWEI AI Mobile v2.1.1",
+    "releaseNotes":  "1. 【紧急修复·启动闪退】修复 v2.1.0 因离线骨架库传递依赖的旧版 WorkManager/Room 混淆规则缺少构造函数导致打开即闪退的问题：升级 androidx.work 至 2.9.1 全面兼容 Android 14/15，补全 R8 构造函数保留规则，并将骨架检测锁定稳态 CPU 模式；已装 v2.1.0 的用户可直接覆盖安装，完整保留数据与授权。\n2. 【重磅新增·全身美型】内置离线 33 点全身骨架引擎（零联网、支持多人合照/背影/躺拍），新增「美体」模块涵盖头肩/腰臂/腿部/胸臀共 15 项精修；长腿采用全宽直线保真算法，拉腿不弯墙、不拉长脸型不压扁鞋底，并支持 50MP 原画质无损提交。\n3. 【人像精修 2.0 全面升级】美颜工作台重构为 8 大模块化暗房分区（一键/祛瑕/皮肤/美型/美体/眼牙/妆容/头发），新增自动祛痘、去黑眼圈、淡法令纹、肤色匀色、去油光、去红血丝、眼神光、6 色口红、3 款腮红、立体眉色、高颅顶蓬松、秀发光泽、6 项五官微调及「清冷氛围妆/超模比例」预设。",
+    "apkUrl":  "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
     "mirrorUrls":  [
-                       "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-                       "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-                       "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-                       "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-                       "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-                       "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-                       "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-                       "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-                       "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk"
+                       "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+                       "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+                       "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+                       "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+                       "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+                       "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+                       "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+                       "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+                       "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk"
                    ],
-    "fallbackUrl":  "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.0/SANWEI-AI-Android-v2.1.0.apk",
-    "sha256":  "8d350a3181e9baacc90c02a0fb9a90e404330797f291288a72dcf42b532e4cff",
-    "sizeBytes":  47270494
+    "fallbackUrl":  "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.1.1/SANWEI-AI-Android-v2.1.1.apk",
+    "sha256":  "246361f412e539392a237e57144dbacf8eb89e6606f625ba99f4542189582623",
+    "sizeBytes":  47329895
 }
