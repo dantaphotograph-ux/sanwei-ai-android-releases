@@ -1,22 +1,22 @@
 {
-    "versionName":  "2.2.1",
-    "versionCode":  28,
+    "versionName":  "2.2.2",
+    "versionCode":  29,
     "forceUpdate":  false,
-    "title":  "SANWEI AI Mobile v2.2.1",
-    "releaseNotes":  "1. 【稳定性与 61MP 内存全面加固】升级 ONNX Runtime 至 1.22.0 实现全线原生库 16KB 页对齐（完整适配 Android 15/16 新机型）；重构 50MP–61MP 修补求解与一键抠主体内存管线（峰值内存大幅下降），全线原画提交加入互斥锁与缓存清理，修复半身照美体闪退、多人合照误塑他人及高分辨率提交偶发闪退。\n2. 【核心修图与工作台体验精修】修复 PS 修补工具连续修补第 2 笔预览异常、返回键误退 App、分屏对比误触及 61MP 重叠区复制伪影；修复美颜多人合照贴脸美白穿洞、斜拍/躺拍美体轴向反转、液化大幅推移后难以还原与反选画笔状态误判；修复 RunningHub 标准任务重试错走工作流、删除排队任务卡死、RAW 切换底片残影、窄条选区校色偏移与融合边缘 1px 暗线。\n3. 【更新链路与隐私安全升级】OTA 分段与断点续传新增 Content-Range 与 SHA-256 严格校验，拦截未校验镜像；收紧全局明文 HTTP 并关闭系统备份泄露风险；内置浏览器脚本与剪贴板监听严格限定在 RunningHub 域名内，绝不触碰支付页面；本地草稿箱新增损坏自动恢复保护。",
-    "apkUrl":  "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
+    "title":  "SANWEI AI Mobile v2.2.2",
+    "releaseNotes":  "1. 【重磅升级·全线超清修图画布】全局修图预览底图由 2048px 升级为默认超清 3K（3072px + 渐进降采样 + JPEG 96），并在「设置 → 画质与导出」新增「流畅 2K / 超清 3K / 极清 4K」三档画质切换（切换或恢复旧草稿时后台自动无缝重建，不影响 50MP 原画质导出）；相机 RAW 16-bit 预览分辨率翻倍升级至 2560px（JPEG 95）；离线美颜、ACR 调色松手补帧与 PS 修补预览同步升至 3072px，静态画布全线升级双三次超清渲染（FilterQuality.high）。\n2. 【黑科技·放大 1:1 原图高清瓦片】在 AI 工作台、离线美颜、液化、ACR 调色与 PS 无缝修补（含分屏对比原图侧与修补指尖放大镜）中，双指放大超过 1.6× 并停手瞬间，原生引擎自动通过 BitmapRegionDecoder 直接从 50MP–61MP 原图按屏幕物理像素裁剪当前视野，放大 4×~8× 精修睫毛、毛孔与发丝呈现 100% 原片锐度且单块峰值内存 <16 MB。\n3. 【细节精修与稳定性】修复 AI 融合提交后画布分辨率回落至 2048px 的隐藏问题；同步放大美颜 3K 预览下的磨皮与自动祛痘半径上限，确保 1440px / 3072px / 50MP 观感一致；旧草稿重建纳入原生全分辨率互斥锁，保持 61MP 低内存稳定运行。",
+    "apkUrl":  "https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
     "mirrorUrls":  [
-                       "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-                       "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-                       "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-                       "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-                       "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-                       "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-                       "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-                       "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-                       "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk"
+                       "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+                       "https://hk.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+                       "https://fastgit.cc/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+                       "https://edgeone.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+                       "https://v6.gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+                       "https://gh-proxy.org/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+                       "https://gh.dpik.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+                       "https://gh.nxnow.top/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+                       "https://ghproxy.net/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk"
                    ],
-    "fallbackUrl":  "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.1/SANWEI-AI-Android-v2.2.1.apk",
-    "sha256":  "dd0dfb4bfca391fcd0952a1f5edefb324066fbd807cab28b8c57cc15a94b9ef2",
-    "sizeBytes":  47699291
+    "fallbackUrl":  "https://gh-proxy.com/https://github.com/dantaphotograph-ux/sanwei-ai-android-releases/releases/download/v2.2.2/SANWEI-AI-Android-v2.2.2.apk",
+    "sha256":  "5661e4608eac4fe3f711c48581db0e12330c23fe85d82177fdd2f740ca9db8c4",
+    "sizeBytes":  47710407
 }
